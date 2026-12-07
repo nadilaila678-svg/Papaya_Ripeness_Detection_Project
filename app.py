@@ -41,7 +41,7 @@ with st.sidebar:
 
 left,right=st.columns([1,1.2])
 with left:
-    upload=st.file_uploader("Unggah foto pepaya (JPG/JPEG/PNG)",type=["jpg","jpeg","png"])
+    upload=st.file_uploader("Unggah foto pepaya (JPG/JPEG/PNG)",type=["jpg","jpeg","png","webp"])
     image=None
     if upload:
         try:
